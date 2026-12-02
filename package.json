@@ -1,0 +1,1 @@
+{"description":"Uppcoder 部署配方（未实测）：Node.js 自启动前置层 + 启动时下载 Xray，VLESS+WS+TLS","engines":{"node":">=20 <25"},"main":"server.js","name":"uppcoder-xray","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
